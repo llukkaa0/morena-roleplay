@@ -1,0 +1,38 @@
+MORENA ROLEPLAY — WEBSITE
+
+SADRŽAJ
+- Višestranični sajt: Početna, O serveru, Pravila, Whitelist, Galerija, Novosti i Kontakt.
+- Navigacija otvara zasebne URL stranice, ne skroluje do sekcija na jednoj stranici.
+- Šest jezika: srpski, hrvatski, engleski, nemački, francuski i italijanski.
+- Izbor jezika se čuva u pregledaču.
+- Responsive dizajn za računar, tablet i telefon.
+- Discord pozivnica: https://discord.gg/VeSvmjz4u
+- Whitelist je jasno označen kao sistem koji će biti dostupan putem Discorda; prijave nisu otvorene i nema lažnog formulara.
+- Server je označen kao U PRIPREMI.
+
+INSTALACIJA
+1. Raspakuj ZIP.
+2. Kopiraj sve fajlove i foldere iz raspakovanog MORENA-WEBSITE paketa u postojeći folder sajta.
+3. Otvori CMD u folderu sajta.
+4. Pokreni: npm install
+5. Pokreni: npm run dev
+6. Otvori adresu koju CMD prikaže (obično http://localhost:5173/).
+
+NAPOMENA
+- Dok je lokalni sajt otvoren, CMD prozor mora ostati pokrenut.
+- Za javno objavljivanje potreban je hosting. Konfiguracija za SPA preusmeravanje uključena je za Netlify i Vercel.
+- Galerija i novosti imaju gotove zasebne stranice, trenutno prikazuju stanje „uskoro“ jer zvanični materijali i objave još nisu dostavljeni.
+- Ovaj paket ne sadrži backend niti administratorski panel. Bezbedan admin panel zahteva serversku autentifikaciju i bazu podataka.
+
+DODATAK — KINEMATOGRAFSKA ISTRAGA
+- Stranica O nama pokreće scenu kancelarije nakon crveno-plavih policijskih rotacija.
+- Sekvenca simulira otvaranje vrata, ulazak, zamućen pogled, pogled kroz prozor ka Beogradu i fokusiranje na istražnu tablu.
+- Kada se tabla izoštri, kamera ostaje mirna. Klik na jednu od tri označene fotografije otvara dosije; zatvaranje dosijea vraća na isti kadar.
+- Dosijei su fikcionalni Roleplay dokumenti. Navedeni član pravilnika je interni, izmišljeni član klana MORENA, a ne stvarni zakon ili sudski akt.
+- Za prikaz stvarnih fotografija članova potrebno je zameniti neutralne oznake fotografijama koje članovi dostave.
+- Pozadinska kancelarija je statična filmska ilustracija sa animiranim pomeranjem kamere; nije pravi video-snimak. Zvučni snimak zevanja još nije uključen.
+
+NAPOMENA O FILMSKOJ SCENI
+Klikom na „O serveru“ pokreće se nova filmska sekvenca odvojena od ostatka sajta. Kadar se menja kroz 7 režiranih faza: vrata, ulazak u kancelariju, umor i zevanje, trljanje očiju, spuštanje ruku na sto i završni kadar istražne table. Na završnoj tabli klik na jedan od tri portreta otvara dosije. Dok je dosije otvoren, završni kadar ostaje zamrznut; zatvaranje vraća istu tablu.
+
+Ova scena je filmska animacija sastavljena od generisanih kadrova, a ne snimak stvarnog glumca ili video sa živom 3D kamerom. Zvuk zevanja nije dodat u ovoj verziji.

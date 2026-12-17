@@ -1,0 +1,18 @@
+MORENA ROLEPLAY — INTERACTIVE DOSSIER REWORK
+
+Pokretanje:
+1. Otvorite novi CMD.
+2. cd /d putanja-do-foldera\MORENA-WEBSITE
+3. npm install
+4. npm run build
+5. npm run dev
+6. Otvorite http://localhost:5173/about
+
+Tok:
+- Pokreni istragu -> Narodna skupština.
+- Otvori dosije -> izbor između LLUKKAA0, ELZ i DOXI.
+- Izaberite člana pre otvaranja fascikle.
+- Otvori fasciklu -> četiri jasno označene strane.
+- Prethodna/Sledeća menjaju strane; zatvaranje vraća na zatvorenu fasciklu.
+
+Napomena: ovo je fikcionalna RP prezentacija. Dokumenti nisu stvarni državni ili sudski spisi.

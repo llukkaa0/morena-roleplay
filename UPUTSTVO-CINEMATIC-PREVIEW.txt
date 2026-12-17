@@ -1,0 +1,10 @@
+MORENA ROLEPLAY — CINEMATIC WEBSITE PREVIEW
+
+1. Pokreni CMD u folderu MORENA-WEBSITE.
+2. Ukucaj: npm install
+3. Ukucaj: npm run dev
+4. Otvori: http://localhost:5173/about
+
+Ovo je vizuelni prototip sajta sa CSS pokretom kamere, promenom filmskih kadrova, vremenskom linijom i interaktivnim RP dosijeima. Nije finalni MP4 snimak niti kontinuirani video.
+
+Postojeći sajt i ostale stranice nisu zamenjeni.

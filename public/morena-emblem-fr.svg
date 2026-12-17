@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 540" role="img" aria-labelledby="t d">
+<title id="t">Français — écu doré ailé de MORENA ROLEPLAY</title>
+<desc id="d">Original gold institutional heraldic shield with expansive swept wings curling behind the shield. Fictional MORENA ROLEPLAY insignia, not an official national emblem.</desc>
+<defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff3cf"/><stop offset=".16" stop-color="#b9822f"/>
+      <stop offset=".34" stop-color="#f9e3a5"/><stop offset=".55" stop-color="#d0a04d"/>
+      <stop offset=".76" stop-color="#ffe9ad"/><stop offset="1" stop-color="#8a5e20"/>
+    </linearGradient>
+    <linearGradient id="shadowGold" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#e9c77f"/><stop offset="1" stop-color="#81571f"/>
+    </linearGradient>
+    <linearGradient id="field" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#30291e"/><stop offset="1" stop-color="#100f0d"/>
+    </linearGradient>
+    <filter id="shadow" x="-35%" y="-25%" width="170%" height="160%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter></defs>
+
+    <g id="wings" stroke="url(#gold)" stroke-linejoin="round">
+      <!-- broad upper wing silhouette -->
+      <path d="M177 150 C139 99 89 64 20 70 C47 88 59 111 66 139
+               C40 126 21 130 8 145 C49 151 73 174 84 205
+               C47 194 23 207 15 226 C65 224 95 246 111 281
+               C77 278 57 294 55 315 C104 306 134 328 148 364
+               C153 388 145 410 126 431 C166 417 187 387 190 352 Z"
+            fill="url(#shadowGold)" stroke-width="5"/>
+      <path d="M243 150 C281 99 331 64 400 70 C373 88 361 111 354 139
+               C380 126 399 130 412 145 C371 151 347 174 336 205
+               C373 194 397 207 405 226 C355 224 325 246 309 281
+               C343 278 363 294 365 315 C316 306 286 328 272 364
+               C267 388 275 410 294 431 C254 417 233 387 230 352 Z"
+            fill="url(#shadowGold)" stroke-width="5"/>
+      <!-- individually carved long flight feathers -->
+      <g fill="#241d13" stroke-width="3.2">
+        <path d="M176 151 C135 113 91 91 37 91 C88 109 121 139 154 181 Z"/>
+        <path d="M169 177 C119 151 78 143 29 151 C83 159 119 183 151 213 Z"/>
+        <path d="M159 211 C112 193 72 193 36 211 C83 207 119 225 145 250 Z"/>
+        <path d="M151 247 C111 238 82 246 54 269 C96 253 126 267 145 291 Z"/>
+        <path d="M150 284 C119 282 95 297 78 321 C109 299 133 306 151 328 Z"/>
+        <path d="M244 151 C285 113 329 91 383 91 C332 109 299 139 266 181 Z"/>
+        <path d="M251 177 C301 151 342 143 391 151 C337 159 301 183 269 213 Z"/>
+        <path d="M261 211 C308 193 348 193 384 211 C337 207 301 225 275 250 Z"/>
+        <path d="M269 247 C309 238 338 246 366 269 C324 253 294 267 275 291 Z"/>
+        <path d="M270 284 C301 282 325 297 342 321 C311 299 287 306 269 328 Z"/>
+      </g>
+      <!-- curled lower pinions, visibly wrapping behind the shield -->
+      <g fill="none" stroke-width="8" stroke-linecap="round">
+        <path d="M155 313 C145 360 150 399 119 432 C102 450 82 451 69 438 C59 427 66 411 80 409"/>
+        <path d="M265 313 C275 360 270 399 301 432 C318 450 338 451 351 438 C361 427 354 411 340 409"/>
+      </g>
+      <g fill="none" stroke="#f7dfa0" stroke-width="2" opacity=".8">
+        <path d="M164 178 Q113 128 58 113 M150 230 Q101 193 52 196 M145 280 Q108 260 78 281"/>
+        <path d="M256 178 Q307 128 362 113 M270 230 Q319 193 368 196 M275 280 Q312 260 342 281"/>
+      </g>
+    </g>
+<path d="M210 32 L225 53 L210 70 L195 53 Z" fill="url(#gold)" stroke="#6f4a1a" stroke-width="2"/>
+
+    <path d="M210 76 L337 119 L326 286
+             C320 369 276 425 210 466
+             C144 425 100 369 94 286 L83 119 Z"
+          fill="#000" opacity=".45" filter="url(#shadow)"/>
+    <path d="M210 65 L334 107 L324 281
+             C319 359 274 414 210 454
+             C146 414 101 359 96 281 L86 107 Z"
+          fill="url(#field)" stroke="url(#gold)" stroke-width="9" stroke-linejoin="round"/>
+    <path d="M210 83 L316 119 L307 279
+             C302 345 265 391 210 428
+             C155 391 118 345 113 279 L104 119 Z"
+          fill="none" stroke="#f1d18c" stroke-width="2.5" opacity=".8"/>
+    
+<path d="M210 159 C247 159 267 184 267 218 C267 252 242 278 210 278 C178 278 153 252 153 218 C153 184 173 159 210 159 Z" fill="#211b12" stroke="url(#gold)" stroke-width="4"/>
+              <path d="M210 174 C237 174 251 193 251 218 C251 243 232 263 210 263 C188 263 169 243 169 218 C169 193 183 174 210 174 Z" fill="none" stroke="#d7ad60" stroke-width="2"/>
+              <path d="M210 190 L220 211 L244 214 L226 230 L230 252 L210 241 L190 252 L194 230 L176 214 L200 211 Z" fill="url(#gold)"/>
+<path d="M150 306 Q210 335 270 306" fill="none" stroke="url(#gold)" stroke-width="3"/>
+<path d="M173 322 L210 343 L247 322" fill="none" stroke="#c99b4d" stroke-width="2"/>
+<path d="M111 465 H309" stroke="url(#gold)" stroke-width="2"/>
+<text x="210" y="492" text-anchor="middle" font-family="Georgia,serif" font-size="22" letter-spacing="5" fill="url(#gold)">MORENA</text>
+<text x="210" y="516" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" letter-spacing="5" fill="url(#gold)">ROLEPLAY</text>
+</svg>
